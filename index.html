@@ -1,11 +1,29 @@
-<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no"><title>晴屿 38F · 云端自助餐厅</title><link rel="icon" href="data:,">  <script type="module" crossorigin src="./assets/game-BYNKUUOs.js"></script>
-  <link rel="modulepreload" crossorigin href="./assets/section-CS-yqdBH.js">
-  <link rel="modulepreload" crossorigin href="./assets/tissueMaps-oENlqlQm.js">
-  <link rel="modulepreload" crossorigin href="./assets/izakaya-DH4JPp1u.js">
-  <link rel="modulepreload" crossorigin href="./assets/warm-DxufgNbe.js">
-  <link rel="modulepreload" crossorigin href="./assets/pineapple-DjA4sLTj.js">
-  <link rel="modulepreload" crossorigin href="./assets/cold-kffZ9lxr.js">
-  <link rel="modulepreload" crossorigin href="./assets/kitchen-CvyzoNKn.js">
-  <link rel="stylesheet" crossorigin href="./assets/game-DAUSx8hC.css">
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>晴屿 38F · 云端自助餐厅</title>
+<link rel="icon" href="data:,">
+<style>
+#arrival{position:fixed;inset:0;z-index:10;display:grid;place-content:center;text-align:center;background:radial-gradient(ellipse at 80% 0%,#f3deb466,transparent 58%),linear-gradient(147deg,#34574f,#132e29);color:#fff6e2}
+#arrival b{font:normal 34px Georgia,"Songti SC",serif;letter-spacing:.16em}
+#arrival small{font:12px sans-serif;letter-spacing:.26em;color:#f3dbb6}
+#arrival i{margin:21px auto;width:118px;height:1px;background:#fffbeb38;overflow:hidden}
+#arrival i:after{content:"";display:block;width:60%;height:100%;background:#ffe1a1;animation:wait38 1.45s ease-in-out infinite}
+@keyframes wait38{from{transform:translateX(-100%)}to{transform:translateX(175%)}}
+</style>
+  <script type="module" crossorigin src="./assets/game-DbFNZrcF.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/section-BznfoaNx.js">
+  <link rel="modulepreload" crossorigin href="./assets/tissueMaps-Wy_PbS4C.js">
+  <link rel="modulepreload" crossorigin href="./assets/izakaya-BwIfzrQC.js">
+  <link rel="modulepreload" crossorigin href="./assets/warm-KbmUhwYu.js">
+  <link rel="modulepreload" crossorigin href="./assets/pineapple-AuNc7anD.js">
+  <link rel="modulepreload" crossorigin href="./assets/cold-CL8eoPGC.js">
+  <link rel="modulepreload" crossorigin href="./assets/kitchen-_6p0efX5.js">
+  <link rel="stylesheet" crossorigin href="./assets/game-B36iWstm.css">
 </head>
-<body style="margin:0;background:#f5eee3"><canvas id="game"></canvas></body></html>
+<body style="margin:0;background:#f5eee3">
+<div id="arrival" role="status"><b>晴屿 38F</b><i></i><small>正在准备餐厅</small></div>
+<canvas id="game"></canvas>
+</body></html>
