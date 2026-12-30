@@ -8,11 +8,15 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%230d423f'/%3E%3Ccircle cx='19' cy='11.5' r='6' fill='%23f4cb83'/%3E%3Cpath d='M3 19q4 1 9-1t9-1 8 0M4 22q5 1 10-1t8-1 6 0M9 25l9-2h6' stroke='%23f5dfac' fill='none'/%3E%3C/svg%3E">
 <style>
 #arrival{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:clamp(15px,4vh,56px);background:radial-gradient(ellipse at 46% 33%,#1d5551,transparent 65%),linear-gradient(141deg,#123d40,#052b2c);color:#fcf1d1;z-index:10;font-size:min(2.05vh,3.45vw,22px);text-align:center;overflow:hidden}
-#arrival svg{flex:none;display:block;height:min(48vh,80vw,542px);width:auto;overflow:visible}
-#arrival b{font:400 4em/1.1 IsleRoman,Georgia,IsleSong,"Songti SC","Noto Serif CJK SC",serif;letter-spacing:.18em;padding-left:.13em}
-#arrival em{font:normal .74em/1 IsleRoman,Georgia,serif;letter-spacing:-.035em}
-#arrival sup{font-size:.56em;vertical-align:top;line-height:1.51;padding-right:.17em}
-#arrival div span{display:flex;align-items:center;justify-content:center;gap:1em;color:#e5c38a;font:400 .85em/1.6 Georgia,serif;letter-spacing:.26em;margin-top:1em}
+#arrival>svg{flex:none;display:block;height:min(45vh,77vw,520px);width:auto;overflow:visible}
+#arrival .arrival-sign{display:flex;align-items:center;gap:2%;color:#fff7df;width:min(34vh,63vw,366px);margin:0 auto;transform:rotate(-5deg)}
+#arrival .arrival-sign svg{display:block;overflow:visible}
+#arrival .isle-name{width:68%}
+#arrival .level{color:#ffd476;width:30%;transform:translateY(6%)}
+#arrival .surf{fill:#ffd476}
+#arrival>div{animation:signed .68s .12s cubic-bezier(.21,.66,.22,1) both}
+@keyframes signed{from{transform:translateY(7px);opacity:.2}to{transform:none;opacity:1}}
+#arrival div span{display:flex;align-items:center;justify-content:center;gap:1em;color:#e5c38a;font:400 .85em/1.6 Georgia,serif;letter-spacing:.26em;margin-top:1.64em}
 #arrival span:before,#arrival span:after{content:"";height:1px;width:2.5em;background:#c29a60}
 #arrival small{font:400 max(12px,.85em)/1.8 system-ui;letter-spacing:.34em;color:#ffefd5db;position:absolute;bottom:max(6vh,env(safe-area-inset-bottom))}
 #arrival .rising{animation:firstlight 2.4s cubic-bezier(.12,.61,.29,1) both}
@@ -25,18 +29,18 @@
 @keyframes crossing{from{transform:translateX(-74px)}to{transform:translateX(104px)}}
 @keyframes lifted{from{transform:translate(-26px,7px);opacity:0}to{transform:translate(9px,-6px);opacity:1}}
 @keyframes unveil{from{clip-path:inset(0)}to{clip-path:inset(0 0 100% 0)}}
-@media(min-aspect-ratio:2/1),(max-height:420px){#arrival{flex-direction:row;gap:4vw;padding-bottom:8vh;font-size:3vh}#arrival svg{height:66vh}}
+@media(min-aspect-ratio:2/1),(max-height:420px){#arrival{flex-direction:row;gap:4vw;padding-bottom:8vh;font-size:3vh}#arrival>svg{height:min(66vh,39vw)}#arrival .arrival-sign{width:min(63vh,39vw)}#arrival small{bottom:max(3vh,env(safe-area-inset-bottom))}}
 @media(prefers-reduced-motion:reduce){#arrival,#arrival *{animation:none!important}}
 </style>
-  <script type="module" crossorigin src="./assets/game-BguYufWW.js"></script>
-  <link rel="modulepreload" crossorigin href="./assets/section-BBoycg0s.js">
-  <link rel="modulepreload" crossorigin href="./assets/tail-xiEOQpVZ.js">
-  <link rel="modulepreload" crossorigin href="./assets/izakaya-C_gyDsMh.js">
-  <link rel="modulepreload" crossorigin href="./assets/warm-DF_hjai9.js">
-  <link rel="modulepreload" crossorigin href="./assets/pineapple-Z5XTemk_.js">
-  <link rel="modulepreload" crossorigin href="./assets/cold-CIfZxz1m.js">
-  <link rel="modulepreload" crossorigin href="./assets/kitchen-CwDWmFQJ.js">
-  <link rel="stylesheet" crossorigin href="./assets/game-D_AMuCER.css">
+  <script type="module" crossorigin src="./assets/game-Bi9tlSMf.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/section-CpoXITOn.js">
+  <link rel="modulepreload" crossorigin href="./assets/tail-CVnoDkDU.js">
+  <link rel="modulepreload" crossorigin href="./assets/izakaya-RF0_DxxY.js">
+  <link rel="modulepreload" crossorigin href="./assets/warm-CtuVb7xE.js">
+  <link rel="modulepreload" crossorigin href="./assets/pineapple-BaZxTBia.js">
+  <link rel="modulepreload" crossorigin href="./assets/cold-CN0Bzh72.js">
+  <link rel="modulepreload" crossorigin href="./assets/kitchen-BX6XjPqN.js">
+  <link rel="stylesheet" crossorigin href="./assets/game-CPDGw5qR.css">
 </head>
 <body style="margin:0;background:#f5eee3">
 <div id="arrival" role="status">
@@ -69,7 +73,43 @@
   <g class="arrival-ferry"><path fill="#ee8452" d="M207 351h58l-12 10h-37Z"/><path d="M218 350v-11h30v11m-17-11v-8" stroke="#fff3c8" stroke-width="4"/><path d="M129 366l116-2m-101 11 33-5h57" stroke="#b9d0b0" stroke-width="2"/></g>
  </g>
 </svg>
-<div><b>晴屿<em>38<sup>F</sup></em></b><span>ISLE &nbsp; RIVER DINING</span></div>
+<div><h1 class="arrival-sign" aria-label="晴屿 38F">
+ <svg aria-hidden="true" class="isle-name" viewBox="-6 -7 315 173" fill="currentColor">
+  <g transform="translate(12 4) skewX(-6)">
+   <g class="clear">
+    <path d="M12 36C18 31 24 33 24 39L22 105C22 116 14 119 12 112C7 95 9 55 8 42Q8 38 12 36Z"/>
+    <path d="M14 39C24 34 42 31 49 33Q56 35 56 43L52 100C52 109 47 113 41 110C37 108 40 99 40 90L42 47Q42 43 38 44L16 48Z"/>
+    <path d="M18 69Q28 61 43 64L43 70C35 71 27 76 19 75Z M17 98C27 94 39 92 47 94L46 102L17 107Z"/>
+    <path d="M65 21Q91 15 126 14C138 14 139 21 128 22L72 31C63 32 57 25 65 21Z"/>
+    <path d="M73 38Q89 33 119 33C128 33 130 39 122 41L80 47C71 49 65 41 73 38Z"/>
+    <path d="M90 7C92 0 102 -2 104 5C107 15 101 48 99 58L89 58Z"/>
+    <path d="M59 56C84 51 128 47 148 51C156 53 154 57 146 58C115 58 84 63 65 66C57 67 50 60 59 56Z"/>
+    <path d="M70 77C69 63 85 67 84 79C83 98 75 122 61 131C55 135 55 130 57 126C65 111 69 91 70 77Z"/>
+    <path d="M77 72Q90 67 119 65C134 64 132 69 131 83Q128 120 123 135C119 146 112 146 101 130Q95 123 103 125L110 127Q114 128 115 118L118 79Q118 75 113 75L78 81Z"/>
+    <path d="M78 90Q99 84 116 85L114 91L77 98ZM75 106Q99 100 116 101L116 107L75 115Z"/>
+   </g>
+   <g transform="translate(4 -3) rotate(2 210 60)">
+    <path d="M180 22C181 16 193 15 194 22C195 33 194 69 190 93L177 98Z"/>
+    <path d="M157 59C156 51 166 49 168 56C171 65 167 80 168 89C180 85 195 82 205 82L200 92C189 93 175 97 165 101Q154 106 155 93Z"/>
+    <path d="M202 53C203 45 214 45 215 54C216 68 211 89 208 94C205 99 199 97 199 90Z"/>
+    <path d="M234 13C237 5 250 6 249 14L239 65Q239 68 243 67Q276 64 285 66Q296 67 294 79C290 103 277 132 265 142C258 148 250 142 244 131C240 125 239 121 246 124L254 128Q258 130 262 124C271 112 276 93 278 82Q279 77 273 77L233 80C222 81 221 76 224 66Z"/>
+    <path d="M237 34C250 31 272 27 287 29C296 30 296 35 286 37L237 46Z"/>
+    <path d="M204 104C221 97 247 93 264 94C275 95 271 99 263 101C242 104 229 109 211 114C204 116 197 107 204 104Z"/>
+   </g>
+   <path class="surf" d="M3 151Q61 116 184 141C218 148 261 154 299 135Q308 132 300 138C264 161 227 162 176 152Q61 129 5 154Z"/>
+  </g>
+ </svg>
+ <svg class="level" viewBox="-5 -20 150 135" fill="none" aria-hidden="true">
+  <g class="ferry-birds" stroke="currentColor" stroke-width="2.35" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M23 2Q34 -2 41 6Q44 -6 57 -10 M73 -10Q82 -12 85 -7Q89 -15 97 -16"/>
+  </g>
+  <g stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" transform="rotate(-7 60 69)" stroke-width="6.5">
+   <path d="M9 48C18 33 46 25 46 38Q46 50 19 64C45 51 48 70 33 86C18 102 -1 103 3 89"/>
+   <path d="M88 51C103 21 68 27 66 47C65 59 93 68 87 80C79 100 47 96 54 80C59 67 92 59 92 39"/>
+   <path d="M104 28L140 25M115 29L104 69M102 49L132 45" stroke-width="4.5"/>
+  </g>
+ </svg>
+</h1><span>ISLE &nbsp; RIVER DINING</span></div>
 <small>正在准备餐厅</small>
 </div>
 <canvas id="game" aria-label="晴屿 38F 自助餐厅"></canvas>
